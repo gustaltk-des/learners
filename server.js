@@ -1,1 +1,5 @@
-console.log("Hello World")
+console.log("Hello World");
+
+let a = 12;
+let b = 13;
+console.log(a + b);
